@@ -3,10 +3,10 @@ import z from "zod";
 /**
  * Action validator
  */
-export const Action = z.object({
+export const Action = z.strictObject({
   on: z.string(),
   do: z.literal(["click", "type"]),
-  value: z.string().optional(),
+  value: z.string().default(""),
 });
 
 /**

@@ -4,7 +4,7 @@ import { Action } from "./action.js";
 /**
  * The pathway validator
  */
-export const LifecyclePathway = z.object({
+export const LifecyclePathway = z.strictObject({
   at: z.string().optional(),
   act: z.array(Action),
 });

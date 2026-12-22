@@ -9,6 +9,8 @@
     "strict": true,
     "sourceMap": true,
     "outDir": "dist",
+    "skipLibCheck": true,
+    "types": ["node"]
   },
   "include": ["src/**/*.ts"]
 }
